@@ -40,7 +40,7 @@ om = {
 
 **Languages & Databases**
 
-<img src="https://skillicons.dev/icons?i=py,mysql,postgres&theme=dark" alt="Languages and databases" />
+<img src="https://skillicons.dev/icons?i=py,mysql,postgres,mongodb&theme=dark" alt="Languages and databases" />
 
 **BI & Visualization**
 
@@ -55,11 +55,11 @@ om = {
 
 **Data Science & ML**
 
-<img src="https://skillicons.dev/icons?i=pandas,numpy,sklearn,pytorch&theme=dark" alt="Data science and ML" />
+<img src="https://skillicons.dev/icons?i=pandas,sklearn,pytorch&theme=dark" alt="Data science and ML" />
 
 **Cloud & Tools**
 
-<img src="https://skillicons.dev/icons?i=azure,aws,git,github,vscode,linux&theme=dark" alt="Cloud and tools" />
+<img src="https://skillicons.dev/icons?i=aws,git,github,vscode,linux&theme=dark" alt="Cloud and tools" />
 
 **Learning & Exploring**
 
