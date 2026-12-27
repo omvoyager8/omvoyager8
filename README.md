@@ -107,6 +107,13 @@ om = {
 </div>
 
 ## 📈 Contribution Graph
+<div align="center">
+
+<img src="https://ghchart.rshah.org/E63946/omvoyager8" width="100%" alt="GitHub contribution chart" />
+
+</div>
+
+## 📈 Contribution Graph
 
 <div align="center">
 
