@@ -51,7 +51,23 @@ om = {
 
 **Big Data & Pipelines**
 
-<img src="https://skillicons.dev/icons?i=hadoop,spark,airflow,databricks&theme=dark" alt="Big data and pipelines" />
+<h4 align="center">Big Data &amp; Pipelines</h4>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Hadoop-FFCC01?style=for-the-badge&amp;logo=apachehadoop&amp;logoColor=black" alt="Hadoop" />
+<img src="https://img.shields.io/badge/HDFS-F4B400?style=for-the-badge" alt="HDFS" />
+<img src="https://img.shields.io/badge/YARN-2C8EBB?style=for-the-badge" alt="YARN" />
+<img src="https://img.shields.io/badge/MapReduce-6C757D?style=for-the-badge" alt="MapReduce" />
+<img src="https://img.shields.io/badge/Hive-FDEE21?style=for-the-badge&amp;logo=apachehive&amp;logoColor=black" alt="Hive" />
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&amp;logo=apachespark&amp;logoColor=white" alt="Apache Spark" />
+<img src="https://img.shields.io/badge/PySpark-D9480F?style=for-the-badge&amp;logo=apachespark&amp;logoColor=white" alt="PySpark" />
+<img src="https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&amp;logo=apachekafka&amp;logoColor=white" alt="Kafka" />
+<img src="https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&amp;logo=apacheairflow&amp;logoColor=white" alt="Airflow" />
+<img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&amp;logo=databricks&amp;logoColor=white" alt="Databricks" />
+</p>
 
 **Data Science & ML**
 
