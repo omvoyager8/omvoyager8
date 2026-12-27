@@ -49,8 +49,6 @@ om = {
 <img src="https://img.shields.io/badge/Microsoft_Fabric-117865?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft Fabric" />
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
 
-**Big Data & Pipelines**
-
 <h4 align="center">Big Data &amp; Pipelines</h4>
 
 <p align="center">
