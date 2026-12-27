@@ -71,7 +71,6 @@ om = {
 
 <img src="https://skillicons.dev/icons?i=pandas,sklearn,pytorch&theme=dark" alt="Data science and ML" />
 <p align="center">
-<img src="https://skillicons.dev/icons?i=sklearn" alt="sklearn" />
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&amp;logo=pandas&amp;logoColor=white" alt="Pandas" />
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&amp;logo=numpy&amp;logoColor=white" alt="NumPy" />
 </p>
