@@ -100,20 +100,6 @@ om = {
 <img src="https://capsule-render.vercel.app/api?type=rect&color=E63946&height=2" width="100%" alt="divider" />
 
 ## 📈 Contribution Graph
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=omvoyager8&custom_title=Om%27s%20Data%20%26%20Code%20Activity&bg_color=0d1117&color=F75C7E&line=E63946&point=FFFFFF&area=true&area_color=E63946&title_color=F75C7E&hide_border=true&radius=10" width="100%" alt="Activity graph" />
-
-</div>
-
-## 📈 Contribution Graph
-<div align="center">
-
-<img src="https://ghchart.rshah.org/E63946/omvoyager8" width="100%" alt="GitHub contribution chart" />
-
-</div>
-
-## 📈 Contribution Graph
 
 <div align="center">
 
