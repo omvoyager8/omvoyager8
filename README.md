@@ -107,6 +107,14 @@ om = {
 
 </div>
 
+## 📈 Contribution Graph
+
+<div align="center">
+
+<img src="https://ghchart.rshah.org/E63946/omvoyager8" width="100%" alt="Om's GitHub contribution chart" />
+
+</div>
+
 <img src="https://capsule-render.vercel.app/api?type=rect&color=E63946&height=2" width="100%" alt="divider" />
 
 ## 💼 What I'm Working On
